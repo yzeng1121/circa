@@ -1,4 +1,4 @@
-# UniCycle
+# Circa - Student Marketplace
 
 A peer-to-peer campus marketplace app that makes it easy for college students to buy and sell items within their campus community.
 
